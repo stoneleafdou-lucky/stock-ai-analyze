@@ -24,6 +24,7 @@ export default defineConfig({
     }), 
     tsconfigPaths(),
   ],
+  base: './', // Ensure relative paths for deployment flexibility
   server: {
     proxy: {
       '/api': {
