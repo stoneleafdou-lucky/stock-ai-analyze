@@ -24,7 +24,7 @@ export default defineConfig({
     }), 
     tsconfigPaths(),
   ],
-  base: './', // Ensure relative paths for deployment flexibility
+  base: '/stock-ai-analyze/', // Set base path for GitHub Pages
   server: {
     proxy: {
       '/api': {
